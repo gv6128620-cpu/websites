@@ -1,3 +1,4 @@
+<img width="720" height="1612" alt="Screenshot_20261226-141456" src="https://github.com/user-attachments/assets/2be5dcb5-4454-4667-9b2b-e3c67f85bf01" />
 # Introduction
 
 Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
